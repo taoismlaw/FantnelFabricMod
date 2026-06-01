@@ -1,0 +1,10 @@
+{
+  "fantnel.msg.proxy_starting": "Starting Fantnel proxy...",
+  "fantnel.msg.proxy_started": "Fantnel proxy started successfully",
+  "fantnel.msg.proxy_failed": "Failed to start Fantnel proxy",
+  "fantnel.msg.proxy_stopped": "Fantnel proxy stopped",
+  "fantnel.msg.connecting": "Connecting to server...",
+  "fantnel.msg.connected": "Connected successfully",
+  "fantnel.msg.disconnected": "Disconnected from server",
+  "fantnel.msg.auth_failed": "Authentication failed"
+}

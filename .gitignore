@@ -1,0 +1,36 @@
+# gradle
+.gradle/
+build/
+out/
+classes/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# macOS
+.DS_Store
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven
+target/
+
+# Python
+__pycache__/
+
+# Backup files
+*.bak
+
+# Mac
+.DS_Store
+
+# Gradle
+.gradle
+build/

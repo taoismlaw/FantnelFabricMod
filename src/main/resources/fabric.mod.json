@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "fantnel-fabric-mod",
+  "version": "${version}",
+  "name": "Fantnel Fabric Mod",
+  "description": "Fantnel unbox proxy integration mod for Fabric",
+  "authors": [
+    "Fantnel Community"
+  ],
+  "contact": {
+    "homepage": "https://npyyds.top/",
+    "sources": "https://github.com/taoismlaw/FantnelFabricMod",
+    "issues": "https://github.com/taoismlaw/FantnelFabricMod/issues"
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/fantnel-fabric-mod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "top.npyyds.fantnel.FantnelFabricMod"
+    ],
+    "client": [
+      "top.npyyds.fantnel.client.FantnelClientMod"
+    ]
+  },
+  "mixins": [
+    "fantnel-fabric-mod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "java": ">=21",
+    "minecraft": "1.20.x"
+  }
+}

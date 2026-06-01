@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "top.npyyds.fantnel.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerConnectScreenMixin"
+  ],
+  "client": [
+    "ClientConnectionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
